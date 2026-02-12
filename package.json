@@ -1,0 +1,25 @@
+{
+  "name": "@riwayat/admin-read",
+  "version": "1.0.0",
+  "description": "Admin module for fetching Riwayat team users by role",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "config",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "admin",
+    "users",
+    "roles",
+    "riwayat"
+  ],
+  "author": "",
+  "license": "MIT"
+}

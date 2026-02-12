@@ -1,0 +1,53 @@
+{
+  "users": [
+    {
+      "userId": "USR001",
+      "userName": "Ahmed Khan",
+      "userMobile": "+971501234567",
+      "userEmail": "ahmed.khan@riwayat.com",
+      "roleId": "ROLE_ADMIN"
+    },
+    {
+      "userId": "USR002",
+      "userName": "Sara Ali",
+      "userMobile": "+971502345678",
+      "userEmail": "sara.ali@riwayat.com",
+      "roleId": "ROLE_ADMIN"
+    },
+    {
+      "userId": "USR003",
+      "userName": "Mohammed Hassan",
+      "userMobile": "+971503456789",
+      "userEmail": "mohammed.hassan@riwayat.com",
+      "roleId": "ROLE_MANAGER"
+    },
+    {
+      "userId": "USR004",
+      "userName": "Fatima Ahmed",
+      "userMobile": "+971504567890",
+      "userEmail": "fatima.ahmed@riwayat.com",
+      "roleId": "ROLE_MANAGER"
+    },
+    {
+      "userId": "USR005",
+      "userName": "Omar Rashid",
+      "userMobile": "+971505678901",
+      "userEmail": "omar.rashid@riwayat.com",
+      "roleId": "ROLE_SUPPORT"
+    },
+    {
+      "userId": "USR006",
+      "userName": "Layla Ibrahim",
+      "userMobile": "+971506789012",
+      "userEmail": "layla.ibrahim@riwayat.com",
+      "roleId": "ROLE_SUPPORT"
+    },
+    {
+      "userId": "USR007",
+      "userName": "Yusuf Malik",
+      "userMobile": "+971507890123",
+      "userEmail": "yusuf.malik@riwayat.com",
+      "roleId": "ROLE_VIEWER"
+    }
+  ]
+}
